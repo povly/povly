@@ -16,6 +16,10 @@
 <img src="https://github.com/devicons/devicon/blob/master/icons/cmake/cmake-original.svg" title="СMake" alt="СMake" width="40" height="40">
 </div>
 
+# :tv: PovlyStream
+
+- [**PovlyStream**](https://github.com/povly/povlyStream) — multi-chat desktop app for streamers: Twitch, YouTube, Kick and VK in one native window
+
 # :package: Packages for Moonshine Admin Laravel
 
 - [**Moonshine Media Manager**](https://github.com/yurizoom/moonshine-media-manager) — media file manager
