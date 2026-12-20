@@ -19,6 +19,8 @@
 # :tv: PovlyStream
 
 - [**PovlyStream**](https://github.com/povly/povlyStream) — multi-chat desktop app for streamers: Twitch, YouTube, Kick and VK in one native window
+- Built with Rust + GPUI (Zed's UI framework) — BTTV/7TV/FFZ emotes, viewer profiles
+- Releases for x86-64 v1–v4 + PGO builds, self-updating from the app
 
 # :package: Packages for Moonshine Admin Laravel
 
